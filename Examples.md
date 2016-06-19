@@ -1,5 +1,5 @@
 # Examples
-**Note**: see [Installing](https://github.com/controversial/livejson/wiki/Installing) for basic setup instructions.
+**Note**: see [[Installing]] for basic setup instructions.
 
 
 ## Basic usage
@@ -39,7 +39,7 @@ with foo:
     for i in range(10000):
         foo.append(i)
 ```
-In this way, you can perform many operations very quickly. See [Performance](https://github.com/controversial/livejson/wiki/Performance) for more details.
+In this way, you can perform many operations very quickly. See [[Performance]] for more details.
 
 
 ## Array-based JSON files
