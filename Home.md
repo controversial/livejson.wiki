@@ -1,9 +1,8 @@
 ![livejson](http://luke.deentaylor.com/siteassets/livejson-banner-light.png)
 
-1. [Installation](Installing)
-2. [What is livejson?](#what-is-livejson)
-3. [Why use livejson?](#why-use-livejson)
-4. [Examples](Examples)
+1. [[Home]]
+2. [[Examples]]
+3. [Why](#why-use-livejson)
 
 # What is `livejson`?
 `livejson` is a Python library that allows you to cleanly manipulate JSON objects as though they were Python `dict`s, with your file transparently updating in the background. It's pure-python with no dependencies, and compatible across Python 2 and Python 3.
