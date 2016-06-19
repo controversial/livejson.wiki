@@ -3,6 +3,7 @@
 1. [Installation](Installing)
 2. [What is livejson?](#what-is-livejson)
 3. [Why use livejson?](#why-use-livejson)
+4. [Examples](Examples)
 
 #What is livejson?
 livejson is a Python library that allows you to cleanly manipulate JSON objects as though they were Python dicts, with your file transparently updating in the background. It's pure-python with no dependencies, and compatible across Python 2 and Python 3.
@@ -22,7 +23,5 @@ livejson is a Python library that allows you to cleanly manipulate JSON objects 
 - **Database storage**: you can use `livejson` to easily write flexible JSON databases, without having to worry about complex `open` and `close` operations, or learning how to use the `json` module.
 - **Debugging**: You can use `livejson` to back up your Python objects. If you use a `livejson.Database` instead of a `dict` or a `list` and your script crashes you'll still  have a hard copy of your object. And you barely had to change any of your code.
 - **General-purpose JSON**: If your script or application needs to interact with JSON files in any way, consider using `livejson`, for simplicity's sake. `livejson` can make your code easier to read and understand, and also save you time.
-
-#Example Usage
 
 
