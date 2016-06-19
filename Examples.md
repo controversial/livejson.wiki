@@ -1,6 +1,6 @@
 # Examples
-
 **Note**: see [Installing](https://github.com/controversial/livejson/wiki/Installing) for basic setup instructions.
+
 
 ## Basic usage
 
@@ -27,6 +27,21 @@ and to read it back:
 ```
 bar = foo["key"]
 ```
+
+
+## Performant operations
+`livejson` can be *really slow* sometimes. This comes as a consequence of its "live" nature; every single access to the database or change to a value involves opening, reading or writing, and closing the file. This works great for small files, but it can be an issue on larger files. Fortunately, `livejson` implements caching for just this purpose.
+
+You can use `livejson` with a short-term cache if you know you're going to be doing a lot all at once. Caching is as simple as wrapping whatever operations you want to do in a `with` block:
+```
+foo = livejson.ListFile("test.json")
+with foo:
+    for i in range(10000):
+        foo.append(i)
+```
+In this way, you can perform many operations very quickly. See [Performance](https://github.com/controversial/livejson/wiki/Performance) for more details.
+
+
 ## Array-based JSON files
 JSON files can be just an array. This means a JSON file can start with `[`, like this:
 ```json
