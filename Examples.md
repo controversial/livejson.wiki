@@ -27,3 +27,18 @@ and to read it back:
 ```
 bar = foo["key"]
 ```
+## Array-based JSON files
+JSON files can be just an array. This means a JSON file can start with `[`, like this:
+```json
+["a", "b", "c", {"a": "b"}]
+```
+`livejson` fully supports this type of file. If you've already got this kind of file, using 
+```python
+livejson.File("my_array_file.json")
+```
+will automatically create an object that behaves like a list.
+
+To initialize a new file of this type, use
+```
+foo = livejson.ListDatabase("test.json")
+```
